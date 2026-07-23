@@ -9,7 +9,7 @@ on:
 env:
   REGISTRY: ghcr.io
   IMAGE_NAME: ${{ github.repository }}
-MEDIAWIKI_VERSION: "1.46.0-fpm-alpine"
+  MEDIAWIKI_VERSION: "1.46.0-fpm-alpine"
 
 jobs:
   build:
