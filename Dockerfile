@@ -1,4 +1,4 @@
-ARG MEDIAWIKI_VERSION=1.45.3-fpm-alpine
+ARG MEDIAWIKI_VERSION=1.46.0-fpm-alpine
 
 FROM docker.io/library/mediawiki:${MEDIAWIKI_VERSION}
 
@@ -28,17 +28,17 @@ RUN printf '[PHP]\nupload_max_filesize = 10M\npost_max_size = 12M\n' \
 RUN set -eux; \
     cd /var/www/html/extensions; \
     # CodeMirror
-    wget -qO- https://github.com/wikimedia/mediawiki-extensions-CodeMirror/archive/refs/heads/REL1_45.tar.gz \
+    wget -qO- https://github.com/wikimedia/mediawiki-extensions-CodeMirror/archive/refs/heads/REL1_46.tar.gz \
         | tar xz; \
-    mv mediawiki-extensions-CodeMirror-REL1_45 CodeMirror; \
+    mv mediawiki-extensions-CodeMirror-REL1_46 CodeMirror; \
     # Interwiki
-    wget -qO- https://github.com/wikimedia/mediawiki-extensions-Interwiki/archive/refs/heads/REL1_45.tar.gz \
+    wget -qO- https://github.com/wikimedia/mediawiki-extensions-Interwiki/archive/refs/heads/REL1_46.tar.gz \
         | tar xz; \
-    mv mediawiki-extensions-Interwiki-REL1_45 Interwiki; \
+    mv mediawiki-extensions-Interwiki-REL1_46 Interwiki; \
     # Variables
-    wget -qO- https://github.com/wikimedia/mediawiki-extensions-Variables/archive/refs/heads/REL1_45.tar.gz \
+    wget -qO- https://github.com/wikimedia/mediawiki-extensions-Variables/archive/refs/heads/REL1_46.tar.gz \
         | tar xz; \
-    mv mediawiki-extensions-Variables-REL1_45 Variables; \
+    mv mediawiki-extensions-Variables-REL1_46 Variables; \
     # VariablesLua
     wget -qO- https://github.com/Liquipedia/VariablesLua/archive/refs/tags/1.6.0.tar.gz \
         | tar xz; \
