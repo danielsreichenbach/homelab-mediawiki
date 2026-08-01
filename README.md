@@ -6,7 +6,7 @@ Extends the official `mediawiki:fpm-alpine` image with:
 
 - PostgreSQL and Redis PHP extensions (compiled, not built at runtime)
 - Runtime dependencies: librsvg, lua5.1
-- Additional MediaWiki extensions: CodeMirror, Interwiki, Variables,
+- Additional MediaWiki extensions: CodeMirror, Variables,
   VariablesLua, LuaCache, Mermaid, PortableInfobox
 
 ## Why

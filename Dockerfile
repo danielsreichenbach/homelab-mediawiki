@@ -31,10 +31,6 @@ RUN set -eux; \
     wget -qO- https://github.com/wikimedia/mediawiki-extensions-CodeMirror/archive/refs/heads/REL1_46.tar.gz \
         | tar xz; \
     mv mediawiki-extensions-CodeMirror-REL1_46 CodeMirror; \
-    # Interwiki
-    wget -qO- https://github.com/wikimedia/mediawiki-extensions-Interwiki/archive/refs/heads/REL1_46.tar.gz \
-        | tar xz; \
-    mv mediawiki-extensions-Interwiki-REL1_46 Interwiki; \
     # Variables
     wget -qO- https://github.com/wikimedia/mediawiki-extensions-Variables/archive/refs/heads/REL1_46.tar.gz \
         | tar xz; \
