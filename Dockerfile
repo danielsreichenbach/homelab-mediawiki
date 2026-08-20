@@ -27,27 +27,27 @@ RUN printf '[PHP]\nupload_max_filesize = 10M\npost_max_size = 12M\n' \
 # Install additional MediaWiki extensions not bundled in the image
 RUN set -eux; \
     cd /var/www/html/extensions; \
-    # CodeMirror
+    # CodeMirror (no release tag for REL1_46, use branch HEAD)
     wget -qO- https://github.com/wikimedia/mediawiki-extensions-CodeMirror/archive/refs/heads/REL1_46.tar.gz \
         | tar xz; \
     mv mediawiki-extensions-CodeMirror-REL1_46 CodeMirror; \
-    # Variables
-    wget -qO- https://github.com/wikimedia/mediawiki-extensions-Variables/archive/refs/heads/REL1_46.tar.gz \
+    # Variables (pinned to release tag)
+    wget -qO- https://github.com/wikimedia/mediawiki-extensions-Variables/archive/refs/tags/v2.5.3.tar.gz \
         | tar xz; \
-    mv mediawiki-extensions-Variables-REL1_46 Variables; \
-    # VariablesLua
-    wget -qO- https://github.com/Liquipedia/VariablesLua/archive/refs/tags/1.6.0.tar.gz \
+    mv mediawiki-extensions-Variables-2.5.3 Variables; \
+    # VariablesLua (upgraded from 1.6.0)
+    wget -qO- https://github.com/Liquipedia/VariablesLua/archive/refs/tags/1.7.0.tar.gz \
         | tar xz; \
-    mv VariablesLua-1.6.0 VariablesLua; \
-    # LuaCache
+    mv VariablesLua-1.7.0 VariablesLua; \
+    # LuaCache (unmaintained upstream since 2018, no newer version available)
     wget -qO- https://gitlab.com/hydrawiki/extensions/LuaCache/-/archive/master/LuaCache-master.tar.gz \
         | tar xz; \
     mv LuaCache-master LuaCache; \
-    # Mermaid
+    # Mermaid (pinned to release tag)
     wget -qO- https://github.com/SemanticMediaWiki/Mermaid/archive/refs/tags/6.0.2.tar.gz \
         | tar xz; \
     mv Mermaid-6.0.2 Mermaid; \
-    # PortableInfobox
-    wget -qO- https://github.com/Universal-Omega/PortableInfobox/archive/refs/heads/main.tar.gz \
+    # PortableInfobox (pinned to release tag)
+    wget -qO- https://github.com/Universal-Omega/PortableInfobox/archive/refs/tags/0.3.1.tar.gz \
         | tar xz; \
-    mv PortableInfobox-main PortableInfobox
+    mv PortableInfobox-0.3.1 PortableInfobox
