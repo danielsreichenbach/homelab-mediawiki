@@ -6,8 +6,10 @@ Extends the official `mediawiki:fpm-alpine` image with:
 
 - PostgreSQL and Redis PHP extensions (compiled, not built at runtime)
 - Runtime dependencies: librsvg, lua5.1
-- Additional MediaWiki extensions: CodeMirror, Variables,
+- Additional MediaWiki extensions: Variables,
   VariablesLua, LuaCache, Mermaid, PortableInfobox
+
+(CodeMirror is bundled in the official image since MediaWiki 1.47.)
 
 ## Why
 
@@ -22,8 +24,8 @@ Actions on every push to `main`.
 
 Tags:
 
-- `1.46.0-fpm-alpine-<sha>` -- immutable, pinned to a specific commit
-- `1.46.0-fpm-alpine` -- moving tag, latest build for this version
+- `1.47.1-fpm-alpine-<sha>` -- immutable, pinned to a specific commit
+- `1.47.1-fpm-alpine` -- moving tag, latest build for this version
 - `latest` -- latest build
 
 ## Updating
