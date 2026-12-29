@@ -2,6 +2,10 @@ ARG MEDIAWIKI_VERSION=1.47.2-fpm-alpine
 
 FROM docker.io/library/mediawiki:${MEDIAWIKI_VERSION}
 
+LABEL org.opencontainers.image.title="homelab-mediawiki" \
+      org.opencontainers.image.description="MediaWiki with PostgreSQL, Redis, and extensions for the homelab" \
+      org.opencontainers.image.source="https://github.com/danielsreichenbach/homelab-mediawiki"
+
 # Install runtime dependencies and build PHP extensions in one layer
 RUN set -eux; \
     apk add --no-cache \
