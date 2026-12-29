@@ -1,4 +1,4 @@
-ARG MEDIAWIKI_VERSION=1.47.1-fpm-alpine
+ARG MEDIAWIKI_VERSION=1.47.2-fpm-alpine
 
 FROM docker.io/library/mediawiki:${MEDIAWIKI_VERSION}
 
